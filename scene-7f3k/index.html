@@ -121,9 +121,9 @@
 
 <aside id="panel">
   <h1>RoboDojo 场景复现模型</h1>
-  <p class="sub">4×PiPER X 主从同侧场景：操作者与 2 主臂在框外，2 从臂在靠操作者一侧桌边，主从同朝桌面工作区 · 单位 mm。主臂也是桌子：主臂桌 1200×550、高 750，与从臂桌同长等高；主从底板同为 720×120、中心距均为 600、立柱 860。两块底板都贴桌边、用橙色 G 型夹夹住底板+桌面固定，不钻孔。拖动旋转，滚轮缩放。</p>
+  <p class="sub">4×PiPER X 主从同侧场景：操作者与 2 主臂在框外，2 从臂在靠操作者一侧桌边，主从同朝桌面工作区 · 单位 mm。主臂也是桌子：主臂桌 1200×550、高 750，与从臂桌同长等高，并整体向后移开、与从臂桌间隙 300；主从底板同为 720×120、中心距均为 600、立柱 860。两块底板都贴操作侧桌边、用橙色 C 形 G 型夹夹住底板+桌面固定，不钻孔。拖动旋转，滚轮缩放。</p>
 
-  <div id="spec-card"><b>PiPER X 官方参数</b>：6 自由度、有效负载 1.5kg、本体 4.5kg、工作半径 669.59mm、底座 80×95、安装孔 70×70mm M5×4、台面安装、DC24V、夹爪 500g 开合 0–100mm、示教器 550g<br><b>支架与 G 型夹固定（不钻孔）</b>：底板 720×120×10 贴桌边（从臂贴操作侧桌边、主臂贴框架侧桌边，夹子都落在两桌间隙里），板前缘距桌边 15，底座中心距桌边 75；底板下垫 2mm 防滑橡胶垫。每块底板 4 把重型钢制 G 型夹沿板前缘布置（x=±100、±200，避开臂底座与立柱法兰，外侧一对靠近两臂），夹口开度 ≥50、喉深 ≥100，橙色夹身；上颚压底板上表面、下颚螺杆垫压桌面下表面，螺杆不穿桌。机械臂仍以 M5×4 锁底板（底板攻丝盲孔）<br><b>中间连接（3D 打印 PETG，6 层壁、40% 填充）</b>：一体底座法兰 110×110×12 落在底板上，方形套筒内孔 40.6×40.6 深 100 套住 4040 立柱下端、壁厚 6，四向三角加强筋（前后左右各一片，厚 8、高 90、根部 R4 圆角）；法兰四角 4×M6 圆柱头 + Ø18 平垫圈（孔距 84×84，不用锥形沉头压 PETG）锁入底板攻丝孔，不穿桌面；套筒相邻两面各 2×M5 顶丝（上下间距 50）防转。相机转接头相对水平下倾 62°（可调 45–75°）：背板两侧止转耳包边 10，2×M8（间距 70）+ T 型螺母锁立柱前槽，335L 底部 1/4-20 螺丝锁转接头<br><b>视锥（按官方 FOV 计算，非示意）</b>：335L 光心高出桌面 860、下倾 62°，RGB 94°×68°（640×480 时水平约 82°）。真实足迹是梯形：近边在相机投影后方约 90、远边在投影前方约 1617，远超桌面；模型中锥体按四角射线画、足迹与桌面求交（青实线），超出桌面的梯形部分淡显虚线。900×700 工作区完整落在视场内、画面四周有余量；近操作者一侧约 50 深的桌边条不在画面内<br><b>主从同侧、中心距一致：600mm（4×PiPER X）</b>，操作者与主臂在框外，从臂在靠操作者桌边，主从同朝工作区；靠操作者一侧敞开，卷起的黑幕横杆移至后侧<br><b>主臂桌（不是台架）</b>：长 1200 与从臂桌一致、高 750 等高，进深取 550。主臂底板 720×120×10 贴框架侧桌边（板缘距后沿 15、底座中心距后沿 75），与从臂底板严格同尺寸，板面 762 等高；前方至操作者侧桌边留 475 给主臂活动和操作者手部，G 夹手柄在两桌间隙内朝下，不碰操作者膝盖<br><b>自检</b>：主从同侧 ✓ · 中心距均 600 ✓ · 主从底板均贴桌边 G 型夹固定、每板 4 把橙色夹、不钻孔 ✓ · 底板下防滑橡胶垫 ✓ · 机械臂 M5 锁底板攻丝 ✓ · 主臂桌 1200×550 高 750、与从臂桌同长等高 ✓ · 操作侧无横杆无遮挡 ✓ · 连接件齐全（法兰 / 套筒 / 四向筋 / 平垫圈 / 顶丝 / 止转耳）✓ · 视锥按官方 FOV 真实几何（近边投影后 90 / 远边前方 1617、足迹∩桌面青实线、超桌面淡显）✓ · 工作区 900×700 在视场内 ✓ · 部件只接触不穿插（夹颚压板面、螺杆垫压桌下、立柱落套筒底垫、相机贴转接面）✓</div>
+  <div id="spec-card"><b>PiPER X 官方参数</b>：6 自由度、有效负载 1.5kg、本体 4.5kg、工作半径 669.59mm、底座 80×95、安装孔 70×70mm M5×4、台面安装、DC24V、夹爪 500g 开合 0–100mm、示教器 550g<br><b>支架与 G 型夹固定（不钻孔）</b>：底板 720×120×10 贴操作侧桌边（主从同侧同贴法：从臂夹子落在两桌间隙里、主臂夹子夹操作侧边缘），板前缘距桌边 15，底座中心距桌边 75；底板下垫 2mm 防滑橡胶垫。每块底板 4 把重型钢制 G 型夹沿板前缘布置（x=±100、±235，外侧一对尽量外移、夹身距臂底座内缘约 13 不干涉，内侧避开立柱法兰），夹口开度 ≥50、喉深 ≥100，橙色 C 形弯曲夹身带脊背加强筋、圆角过渡，比例按 37mm 叠层（底板 10+橡胶垫 2+桌面 25）收小；上压垫与下螺杆同轴，上垫贴底板上表面、下垫贴桌面下表面，螺杆不穿桌、不穿底板，脊背在桌外不碰桌沿。板端防翘：外侧夹已外移至 ±235，夹外板端约 125 靠底板刚度与橡胶垫摩擦贴合，采集前逐端按压检查板端无翘起、无间隙，翘起先重夹外侧夹再采集。机械臂底座按官方图纸 80×95、四角 4×Ø5.4 贯穿孔距 70×70（中间 Ø72 圆 + 6 个内部沉孔不动），底板两端各一组 70×70 孔与之对齐（板面孔环/孔洞示意，爆炸视图抬起底座可见），M5×4 穿底座锁底板攻丝盲孔，垫圈 Ø9.6 不越底座 80 侧边，6 个内部沉孔收在 Ø72 凸台内<br><b>中间连接（3D 打印 PETG，6 层壁、40% 填充）</b>：一体底座法兰 110×110×12 落在底板中央，黑色 40×40 方柱下端插入方形套筒（内孔 40.6×40.6 深 100、壁厚 6，像棍子插进套筒固定，套筒口收口圈套住方柱），法兰四角螺栓锁底板，四向三角加强筋（前后左右各一片，厚 8、高 90、根部 R4 圆角）；法兰四角 4×M6 圆柱头 + Ø18 平垫圈（孔距 84×84，不用锥形沉头压 PETG）锁入底板攻丝孔，M6 螺杆段穿法兰入底板（爆炸视图抬起立柱可见），不穿桌面；套筒相邻两面各 2×M5 顶丝（上下间距 50）防转，方柱槽线与柱面齐平不顶套筒壁。相机转接头相对水平下倾 62°（可调 45–75°）：背板两侧止转耳包边 10，2×M8（间距 70）穿背板入 40×40 方柱正面槽、锁槽内 T 型螺母，335L 底部 1/4-20 螺丝锁转接头<br><b>视锥（按官方 FOV 计算，非示意）</b>：335L 光心高出桌面 860、下倾 62°，RGB 94°×68°（640×480 时水平约 82°）。真实足迹是梯形：近边在相机投影后方约 90、远边在投影前方约 1617，远超桌面；模型中锥体按四角射线画、足迹与桌面求交（青实线），超出桌面的梯形部分淡显虚线。900×700 工作区完整落在视场内、画面四周有余量；近操作者一侧约 50 深的桌边条不在画面内<br><b>主从同侧、中心距一致：600mm（4×PiPER X）</b>，操作者与主臂在框外，从臂在靠操作者桌边，主从同朝工作区；靠操作者一侧敞开，卷起的黑幕横杆移至后侧<br><b>主臂桌（不是台架）</b>：长 1200 与从臂桌一致、高 750 等高，进深取 550，整体向后（远离框架）移开，与从臂桌间隙 300、距框架前脸 150，操作者站位随之后移。主臂底板 720×120×10 贴操作侧桌边（板缘距操作侧桌边 15、底座中心距桌边 75），与从臂底板严格同尺寸，板面 762 等高；后方至框架侧桌边留 475 给主臂活动，G 夹夹操作侧边缘、手柄朝下，站位与夹子留出距离不碰膝盖<br><b>自检</b>：主从同侧 ✓ · 中心距均 600 ✓ · 主从底板均贴操作侧桌边 G 型夹固定、每板 4 把橙色 C 形夹、不钻孔 ✓ · 主臂桌后移、两桌间隙 300、操作者站位后移 ✓ · 底板下防滑橡胶垫 ✓ · 机械臂 M5 锁底板攻丝 ✓ · 主臂桌 1200×550 高 750、与从臂桌同长等高 ✓ · 操作侧无横杆无遮挡 ✓ · 连接件齐全（法兰 / 套筒 / 四向筋 / 平垫圈 / 顶丝 / 止转耳）✓ · 视锥按官方 FOV 真实几何（近边投影后 90 / 远边前方 1617、足迹∩桌面青实线、超桌面淡显）✓ · 工作区 900×700 在视场内 ✓ · 部件只接触不穿插（G 夹上下压垫同轴压板面/桌下、脊背加强筋、立柱槽线齐平不顶套筒壁、立柱落套筒底垫、相机贴转接面）✓ · 外侧 G 夹外移至 ±235 避底座、板端防翘检查 ✓</div>
 
   <div class="toggles">
     <label class="toggle"><input type="checkbox" id="t-curtain" checked>黑幕</label>
@@ -153,7 +153,7 @@
   <button id="assess-head" aria-expanded="false">承重与相机覆盖结论<span class="chev">▾</span></button>
   <div id="assess-body">
     <h2>承重结论 <span class="grade warn">G 型夹可用 · 采集前查夹紧</span></h2>
-    <p>双臂 + 负载 + 支架约 <span class="spec">15~20kg</span>，远低于钢框架桌 <span class="spec">150kg 级</span>承重。固定改 G 型夹、不钻孔：每块 <span class="spec">720×120×10</span> 底板贴桌边（板缘距桌边 <span class="spec">15mm</span>），板下垫 <span class="spec">2mm</span> 防滑橡胶垫，<span class="spec">4 把</span>重型钢制 G 型夹（夹口开度 <span class="spec">≥50mm</span>、喉深 <span class="spec">≥100mm</span>）沿板前缘夹住底板+桌面，上颚压板面、下颚螺杆垫压桌面下表面；机械臂以 <span class="spec">M5×4</span> 锁底板攻丝孔。PiPER X 本体 <span class="spec">4.5kg</span>，4 把重型夹的夹紧力压倾覆力矩绰绰有余，真正的风险是夹子被碰松或橡胶垫老化滑移：采集前逐把检查夹紧、手柄朝下避开膝盖与通道，并给底板加一条安全绳防坠。立柱下端插入 3D 打印一体底座套筒（深 <span class="spec">100</span>）并由四向加强筋抗摆，法兰四角 <span class="spec">4×M6</span> 锁底板（不穿桌），套筒相邻两面各 <span class="spec">2×M5</span> 顶丝防转。</p>
+    <p>双臂 + 负载 + 支架约 <span class="spec">15~20kg</span>，远低于钢框架桌 <span class="spec">150kg 级</span>承重。固定改 G 型夹、不钻孔：每块 <span class="spec">720×120×10</span> 底板贴操作侧桌边（板缘距桌边 <span class="spec">15mm</span>，主臂桌已整体后移、与从臂桌间隙 <span class="spec">300mm</span>），板下垫 <span class="spec">2mm</span> 防滑橡胶垫，<span class="spec">4 把</span>重型钢制 G 型夹（夹口开度 <span class="spec">≥50mm</span>、喉深 <span class="spec">≥100mm</span>）沿板前缘夹住底板+桌面，上颚压面垫贴板面、下颚螺杆压垫贴桌面下表面，螺杆不穿桌；机械臂以 <span class="spec">M5×4</span> 锁底板攻丝孔。PiPER X 本体 <span class="spec">4.5kg</span>，4 把重型夹的夹紧力压倾覆力矩绰绰有余，真正的风险是夹子被碰松或橡胶垫老化滑移：采集前逐把检查夹紧、手柄朝下，并按压两端板端确认无翘起（外侧夹已外移至 ±235、夹外板端约 125，翘起先重夹外侧夹），主臂夹子在操作侧边缘、操作者站位已随桌后移避开手柄，并给底板加一条安全绳防坠。黑色方柱下端插入底板中央的法兰套筒底座（深 <span class="spec">100</span>，像棍子插进套筒）并由四向加强筋抗摆，法兰四角 <span class="spec">4×M6</span> 螺栓锁底板（不穿桌），套筒相邻两面各 <span class="spec">2×M5</span> 顶丝防转。</p>
     <h2>相机覆盖结论 <span class="grade ok">工作区在视场内有余量</span></h2>
     <p>335L 光心距桌面 <span class="spec">860mm</span>、相对水平下倾 <span class="spec">62°（可调 45–75°）</span>，官方 RGB <span class="spec">94°×68°±3°</span>（640×480 时水平约 <span class="spec">82°</span>）。按 FOV 四角射线算，桌面足迹是梯形：近边在相机投影后方约 <span class="spec">90mm</span>、远边在投影前方约 <span class="spec">1617mm</span>，远超桌面——模型里的视锥已按真实几何画（超出部分淡显虚线），不再是正好罩住工作区的示意。足迹与桌面求交覆盖整个桌面宽度、纵深到近操作者侧约 <span class="spec">50mm</span> 桌边条为止（该条不在画面内）；<span class="spec">900×700</span> 工作区（绿框）完整落在视场内、画面四周有余量，标定按工作区做。305 腕部相机工作距离 <span class="spec">4~100cm</span>，近距罩夹爪无死区，装好实拍确认。</p>
   </div>
@@ -177,8 +177,8 @@ scene.background=new THREE.Color(0x14171c);
 scene.fog=new THREE.Fog(0x14171c,9,20);
 
 var camera=new THREE.PerspectiveCamera(42,innerWidth/innerHeight,0.05,60);
-if(innerWidth<640)camera.position.set(4.9,3.8,5.9);
-else camera.position.set(3.7,2.95,4.5);
+if(innerWidth<640)camera.position.set(5.1,3.9,6.3);
+else camera.position.set(3.9,3.05,4.9);
 
 var renderer=new THREE.WebGLRenderer({antialias:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -193,7 +193,7 @@ container.appendChild(renderer.domElement);
 /* 不用 PMREM 环境贴图：软件渲染下生成太慢，靠三盏灯打亮金属面 */
 
 var controls=new THREE.OrbitControls(camera,renderer.domElement);
-controls.target.set(0,0.92,0.35);
+controls.target.set(0,0.92,0.5);
 controls.enableDamping=true;controls.dampingFactor=0.08;
 controls.minDistance=0.6;controls.maxDistance=12;
 controls.maxPolarAngle=Math.PI*0.52;
@@ -230,7 +230,7 @@ var M={
   black:function(){return mat(0x17181b,0.72,0.15);},
   rubber:function(){return mat(0x101114,0.9,0);},
   plate:function(){return mat(0xb9c0c9,0.3,0.92);},
-  printed:function(){return mat(0x3d434c,0.82,0.04);},   /* 3D 打印 PETG 件：哑光深灰，与铝件/相机区分 */
+  printed:function(){return mat(0x26292f,0.82,0.04);},   /* 3D 打印 PETG 件：哑光黑（同论文实拍套筒底座） */
   accent:function(){return mat(0xff8a3d,0.5,0.2);},
   lens:function(){return mat(0x0d2233,0.15,0.6,{emissive:0x0a2e44,emissiveIntensity:0.7});},
   led:function(){return mat(0xffffff,0.4,0,{emissive:0xfff3da,emissiveIntensity:2.6});}
@@ -464,34 +464,94 @@ tablePieces.forEach(function(p){p.base=p.g.position.clone();});
       335L 光心距桌面 860、朝桌面工作区（-z）俯视；
       主从同侧：底板贴操作侧桌边（板前缘距桌边 15）→ 底板中心 z=+0.525，G 型夹固定
    ================================================================ */
-/* 重型钢制 G 型夹（橙色夹身，如论文实拍）：局部坐标原点在螺杆轴线，
-   局部 +z 朝桌外（脊背侧）、-z 朝桌内；dir=+1 脊背在 +z（从臂），dir=-1 脊背在 -z（主臂）。
-   上颚底面压底板上表面（762），螺杆垫顶面压桌面下表面（725），螺杆不穿桌；
-   喉深 100（螺杆轴线到脊背内侧），夹口开度 112（上颚底面到下颚顶面）≥50。 */
+/* 重型钢制 G 型夹（橙色，如论文实拍）：C 形弯曲夹身为一条带圆角的挤出轮廓 + 脊背加强筋，
+   不是方块拼凑。局部坐标原点在螺杆轴线，局部 +z 朝桌外（脊背侧）、-z 朝桌内；
+   dir=+1 脊背在 +z（从臂夹操作侧桌边、主臂夹操作侧边缘，脊背都在桌外）。
+   上颚下方的压面垫底面贴底板上表面（762），螺杆压垫顶面贴桌面下表面（725），
+   螺杆只在桌面下方、不穿桌不穿底板；喉深 100（螺杆轴线到脊背内侧），
+   脊背距桌边（轴线外 40）留 60 间隙，不碰桌沿与封边。比例按 37 叠层收小，内开口高约 87。 */
 function makeGClamp(parent,x,screwZ,dir,handleDeg){
   var g=new THREE.Group();
   g.position.set(x,0,screwZ);
   if(dir<0)g.rotation.y=Math.PI;
   parent.add(g);
-  var orange=mat(0xe85d04,0.45,0.35), orangeDark=mat(0xc24e02,0.5,0.35);
-  box(g,0.028,0.018,0.1,0,0.771,0.035,orange);            /* 上颚：颚尖 z=-15 压板面 40 深 */
-  box(g,0.03,0.15,0.03,0,0.705,0.1,orange);               /* 脊背 */
-  box(g,0.01,0.112,0.01,0,0.706,0.12,orangeDark);         /* 脊背加强筋 */
-  box(g,0.028,0.02,0.105,0,0.64,0.0325,orange);           /* 下颚 */
-  cyl(g,0.014,0.02,0,0.66,0,orangeDark);                  /* 螺杆螺母座 */
-  cyl(g,0.007,0.118,0,0.659,0,M.steel());                 /* 螺杆 */
-  cyl(g,0.016,0.007,0,0.7215,0,M.aluDark());              /* 压垫：顶面贴桌面下表面 */
-  cyl(g,0.011,0.02,0,0.605,0,M.steel());                  /* 手柄毂 */
-  var handle=new THREE.Group();handle.position.set(0,0.605,0);
+  var orange=mat(0xe85d04,0.42,0.28), orangeDark=mat(0xc24e02,0.5,0.3);
+  /* C 形夹身轮廓：形状 x = 局部 z（朝桌外为正），形状 y = 世界高度。
+     比例按 37mm 叠层（底板10+橡胶垫2+桌面25）收小：上颚厚约18、脊背厚24、下颚厚22，
+     内开口高约87（夹口开度≥50），喉深100（螺杆轴线到脊背内侧），全圆角过渡。 */
+  var sh=new THREE.Shape();
+  sh.moveTo(-0.05,0.7645);                                    /* 上颚颚尖下表面 */
+  sh.lineTo(0.076,0.7645);                                    /* 上颚下表面 */
+  sh.quadraticCurveTo(0.1,0.7645,0.1,0.722);                  /* 内侧弯入脊背（喉深 100） */
+  sh.lineTo(0.1,0.702);
+  sh.quadraticCurveTo(0.1,0.678,0.072,0.678);                 /* 脊背内侧下弯 */
+  sh.lineTo(-0.014,0.678);                                    /* 下颚上表面 */
+  sh.quadraticCurveTo(-0.028,0.678,-0.028,0.667);             /* 下颚颚尖圆角 */
+  sh.quadraticCurveTo(-0.028,0.656,-0.014,0.656);
+  sh.lineTo(0.09,0.656);                                      /* 下颚下表面 */
+  sh.quadraticCurveTo(0.124,0.656,0.124,0.692);               /* 外侧下弯 */
+  sh.lineTo(0.124,0.748);                                     /* 脊背外侧（厚24） */
+  sh.quadraticCurveTo(0.124,0.786,0.086,0.786);               /* 顶部外弯 */
+  sh.quadraticCurveTo(0.0,0.788,-0.036,0.781);                /* 上颚上表面（向颚尖收薄） */
+  sh.quadraticCurveTo(-0.05,0.779,-0.05,0.7645);              /* 颚尖圆角 */
+  var geo=new THREE.ExtrudeGeometry(sh,{
+    depth:0.018,bevelEnabled:true,bevelThickness:0.0025,bevelSize:0.0025,
+    bevelSegments:3,curveSegments:24});
+  var body=new THREE.Mesh(geo,orange);
+  body.rotation.y=-Math.PI/2;      /* 形状 x -> 局部 +z，挤出方向 -> 局部 -x */
+  body.position.x=0.009;           /* 夹身厚 23（含倒角）居中于螺杆轴线 */
+  body.castShadow=true;body.receiveShadow=true;
+  g.add(body);
+  /* 脊背加强筋：沿夹身外轮廓（上颚顶→脊背→下颚底）居中的铸造筋，厚8、外凸约8，
+     内边界埋入夹身与之连成一体，深橙色与夹身区分 */
+  var rib=new THREE.Shape();
+  rib.moveTo(-0.03,0.785);
+  rib.lineTo(0.072,0.791);
+  rib.quadraticCurveTo(0.128,0.79,0.132,0.742);
+  rib.lineTo(0.132,0.686);
+  rib.quadraticCurveTo(0.132,0.648,0.094,0.648);
+  rib.lineTo(0.0,0.648);
+  rib.lineTo(0.0,0.661);
+  rib.lineTo(0.086,0.661);
+  rib.quadraticCurveTo(0.119,0.661,0.119,0.692);
+  rib.lineTo(0.119,0.744);
+  rib.quadraticCurveTo(0.119,0.779,0.068,0.78);
+  rib.lineTo(-0.03,0.775);
+  rib.closePath();
+  var ribMesh=new THREE.Mesh(new THREE.ExtrudeGeometry(rib,{
+    depth:0.006,bevelEnabled:true,bevelThickness:0.001,bevelSize:0.001,
+    bevelSegments:2,curveSegments:20}),orangeDark);
+  ribMesh.rotation.y=-Math.PI/2;
+  ribMesh.position.x=0.003;        /* 筋厚8（含倒角）居中 */
+  ribMesh.castShadow=true;ribMesh.receiveShadow=true;
+  g.add(ribMesh);
+  /* 上压垫与下螺杆严格同轴（同在局部 z=0，偏差0）：上垫底面贴底板上表面（762），
+     顶面贴上颚下表面；下垫顶面贴桌面下表面（725） */
+  cyl(g,0.011,0.0025,0,0.76325,0,M.aluDark());                /* 上压垫 Ø22，同轴 */
+  cyl(g,0.006,0.002,0,0.7655,0,orangeDark);                   /* 压垫颈，入上颚 */
+  /* 下颚螺杆座（与下颚连成一体，螺杆从座中穿出） */
+  cyl(g,0.014,0.034,0,0.661,0,orangeDark);
+  /* 螺杆：只露在螺杆座上方到压垫之间，带螺纹环 */
+  cyl(g,0.007,0.041,0,0.6985,0,M.steel());
+  [0.686,0.697,0.708].forEach(function(ry){
+    var ring=new THREE.Mesh(new THREE.TorusGeometry(0.0072,0.0016,8,24),M.aluDark());
+    ring.rotation.x=Math.PI/2;ring.position.set(0,ry,0);ring.castShadow=true;g.add(ring);
+  });
+  cyl(g,0.008,0.007,0,0.7155,0,M.steel());                    /* 压垫颈 */
+  cyl(g,0.014,0.006,0,0.722,0,M.aluDark());                   /* 下压垫 Ø28：顶面贴桌面下表面（725），与上垫同轴 */
+  /* 螺杆下段 + T 形手柄（各夹角度错开，手柄互不相碰） */
+  cyl(g,0.007,0.012,0,0.64,0,M.steel());
+  cyl(g,0.011,0.02,0,0.628,0,M.steel());                      /* 手柄毂 */
+  var handle=new THREE.Group();handle.position.set(0,0.628,0);
   handle.rotation.y=handleDeg*Math.PI/180;g.add(handle);
-  cyl(handle,0.005,0.15,0,0,0,M.steel(),0,Math.PI/2);     /* 手柄杆（各夹错开角度不相碰） */
-  [-0.075,0.075].forEach(function(hx){
-    var knob=new THREE.Mesh(new THREE.SphereGeometry(0.009,16,12),orangeDark);
+  cyl(handle,0.005,0.14,0,0,0,M.steel(),0,Math.PI/2);         /* T 形手柄杆 */
+  [-0.07,0.07].forEach(function(hx){
+    var knob=new THREE.Mesh(new THREE.SphereGeometry(0.0095,16,12),M.rubber());
     knob.position.set(hx,0,0);knob.castShadow=true;handle.add(knob);
   });
   return g;
 }
-var CLAMP_X=[-0.2,-0.1,0.1,0.2];   /* 避开臂底座(±300)与立柱法兰(±55)，外侧一对靠近两臂 */
+var CLAMP_X=[-0.235,-0.1,0.1,0.235];   /* 外侧一对尽量外移至±235：夹身外缘距臂底座内缘(±260)约13，不干涉；内侧±100避开立柱法兰(±55) */
 
 var bracket=new THREE.Group();
 var BPZ=0.525, COLZ=BPZ, PLATE_TOP=0.762;  /* 底板贴操作侧桌边：板前缘距桌边 15，底座中心距桌边 75 */
@@ -502,30 +562,81 @@ box(bracket,0.72,0.0016,0.003,0,PLATE_TOP-0.0008,BPZ,M.slot()).castShadow=false;
 [-0.3,0.3].forEach(function(cx){
   box(bracket,0.003,0.0016,0.12,cx,PLATE_TOP-0.0008,BPZ,M.slot()).castShadow=false;
 });
+/* 底板孔位示意：70×70 方框刻线 + 每孔孔洞圆 + 孔环，平贴板面（装配时被底座盖住，
+   爆炸视图抬起底座后可见）；法兰 84×84 孔位同法示意 */
+function flatDisc(parent,r,x,y,z,material){
+  var m=new THREE.Mesh(new THREE.CircleGeometry(r,28),material);
+  m.rotation.x=-Math.PI/2;m.position.set(x,y,z);m.receiveShadow=true;parent.add(m);return m;
+}
+function flatRing(parent,rIn,rOut,x,y,z,material){
+  var m=new THREE.Mesh(new THREE.RingGeometry(rIn,rOut,36),material);
+  m.rotation.x=-Math.PI/2;m.position.set(x,y,z);m.receiveShadow=true;parent.add(m);return m;
+}
+function plateHolePattern(parent,cz){
+  [-0.3,0.3].forEach(function(cx){
+    /* 70×70 孔位方框（与底座四角 Ø5.4 孔对齐） */
+    box(parent,0.07,0.0004,0.0016,cx,PLATE_TOP+0.0002,cz-0.035,M.slot()).castShadow=false;
+    box(parent,0.07,0.0004,0.0016,cx,PLATE_TOP+0.0002,cz+0.035,M.slot()).castShadow=false;
+    box(parent,0.0016,0.0004,0.07,cx-0.035,PLATE_TOP+0.0002,cz,M.slot()).castShadow=false;
+    box(parent,0.0016,0.0004,0.07,cx+0.035,PLATE_TOP+0.0002,cz,M.slot()).castShadow=false;
+    [[-0.035,-0.035],[0.035,-0.035],[-0.035,0.035],[0.035,0.035]].forEach(function(p){
+      flatRing(parent,0.00275,0.0055,cx+p[0],PLATE_TOP+0.00035,cz+p[1],M.aluDark()); /* 孔环 Ø11 */
+      flatDisc(parent,0.00275,cx+p[0],PLATE_TOP+0.0003,cz+p[1],M.slot());            /* Ø5.5 孔洞 */
+    });
+  });
+}
+plateHolePattern(bracket,BPZ);
+/* 法兰 84×84 孔位孔环/孔洞（装配时被法兰盖住，爆炸抬起立柱后可见） */
+[[0.042,0.042],[0.042,-0.042],[-0.042,0.042],[-0.042,-0.042]].forEach(function(p){
+  flatRing(bracket,0.003,0.006,p[0],PLATE_TOP+0.00035,COLZ+p[1],M.aluDark());
+  flatDisc(bracket,0.003,p[0],PLATE_TOP+0.0003,COLZ+p[1],M.slot());
+});
 /* 底板 → 桌面：4 把 G 型夹（不钻孔），螺杆轴线距桌边 40，压垫避开桌下横梁 */
 CLAMP_X.forEach(function(x,i){
-  var clamp=makeGClamp(bracket,x,0.56,1,[55,-55,55,-55][i]);
+  var clamp=makeGClamp(bracket,x,0.56,1,[28,42,28,42][i]);
   extraPieces.push({g:clamp,v:new THREE.Vector3(0,-0.12,0.22),base:clamp.position.clone()});
 });
 function armSeat(parent,cx,cz,topY){
-  /* PiPER X 底座占位：外形 80×95（手册图纸），70×70 M5×4 锁底板攻丝孔 */
+  /* PiPER X 底座占位（官方图纸）：外形 80×95 圆角，四角 4×Ø5.4 贯穿孔距 70×70，
+     与底板上同组 70×70 孔位对齐，M5×4 锁底板攻丝孔；中间 Ø72 圆 + 6 个内部沉孔
+     （6×Ø4.5 沉孔 Ø8.96，为底座内部装配螺丝，不动） */
   var g=new THREE.Group();g.position.set(cx,topY,cz);parent.add(g);
-  box(g,0.08,0.012,0.095,0,0.006,0,M.black());
-  cyl(g,0.036,0.02,0,0.022,0,M.aluDark());               /* Ø72 中心凸台 */
-  cyl(g,0.028,0.004,0,0.034,0,M.black());
+  var bs=new THREE.Shape(),bw=0.04,bd=0.0475,br=0.006;
+  bs.moveTo(-bw+br,-bd);bs.lineTo(bw-br,-bd);bs.quadraticCurveTo(bw,-bd,bw,-bd+br);
+  bs.lineTo(bw,bd-br);bs.quadraticCurveTo(bw,bd,bw-br,bd);
+  bs.lineTo(-bw+br,bd);bs.quadraticCurveTo(-bw,bd,-bw,bd-br);
+  bs.lineTo(-bw,-bd+br);bs.quadraticCurveTo(-bw,-bd,-bw+br,-bd);
+  var baseGeo=new THREE.ExtrudeGeometry(bs,{depth:0.012,bevelEnabled:false,curveSegments:12});
+  var base=new THREE.Mesh(baseGeo,M.black());
+  base.rotation.x=-Math.PI/2;      /* 形状平面 -> 水平面，挤出方向 -> +y */
+  base.castShadow=true;base.receiveShadow=true;g.add(base);
+  cyl(g,0.036,0.018,0,0.021,0,M.aluDark());              /* Ø72 中心凸台，顶面高30 */
+  var ring=new THREE.Mesh(new THREE.TorusGeometry(0.036,0.0015,8,48),M.slot());
+  ring.rotation.x=Math.PI/2;ring.position.set(0,0.0125,0);g.add(ring);  /* Ø72 圆线 */
+  cyl(g,0.023,0.01,0,0.035,0,M.black());                  /* 中心转台 Ø46 */
+  for(var ci=0;ci<6;ci++){                                /* 6 个内部沉孔内收至 Ø72 凸台内：分布圆Ø58，沉孔Ø8.96外缘距凸台边2.5 */
+    var ca=ci*Math.PI/3+Math.PI/6;
+    cyl(g,0.00448,0.001,Math.cos(ca)*0.029,0.0305,Math.sin(ca)*0.029,M.steel()); /* 沉孔Ø8.96 */
+    cyl(g,0.00225,0.0014,Math.cos(ca)*0.029,0.0307,Math.sin(ca)*0.029,M.slot()); /* Ø4.5 孔 */
+  }
   [[-0.035,-0.035],[0.035,-0.035],[-0.035,0.035],[0.035,0.035]].forEach(function(p){
-    cyl(g,0.006,0.0015,p[0],0.01275,p[1],M.steel());     /* 平垫圈 */
-    cyl(g,0.0045,0.005,p[0],0.016,p[1],M.steel());       /* M5 圆柱头 */
+    /* 70×70 孔位：与底板孔对齐，M5 穿底座 Ø5.4 孔锁入底板 */
+    cyl(g,0.0027,0.0012,p[0],0.0126,p[1],M.slot());      /* Ø5.4 孔口 */
+    cyl(g,0.0048,0.0015,p[0],0.01275,p[1],M.steel());    /* 平垫圈Ø9.6（≤Ø10）：外缘距底座80侧边0.2，不越边 */
+    cyl(g,0.00425,0.005,p[0],0.016,p[1],M.steel());      /* M5 圆柱头 Ø8.5 */
+    cyl(g,0.0025,0.0215,p[0],0.00275,p[1],M.steel());    /* M5 螺杆段：穿底座Ø5.4孔、入底板攻丝盲孔深8（爆炸抬起底座可见） */
   });
   /* 朝向标记：底座前方板面上的橙色横条，主从同朝工作区（-z） */
   box(g,0.03,0.0016,0.006,0,0.0008,-0.0535,M.accent()).castShadow=false;
   /* 中心十字（凸台顶面） */
-  box(g,0.03,0.0016,0.003,0,0.0368,0,M.accent()).castShadow=false;
-  box(g,0.003,0.0016,0.03,0,0.0368,0,M.accent()).castShadow=false;
+  box(g,0.03,0.0016,0.003,0,0.0408,0,M.accent()).castShadow=false;
+  box(g,0.003,0.0016,0.03,0,0.0408,0,M.accent()).castShadow=false;
   return g;
 }
-armSeat(bracket,-0.3,BPZ,PLATE_TOP);
-armSeat(bracket, 0.3,BPZ,PLATE_TOP);
+[-0.3,0.3].forEach(function(cx){
+  var seat=armSeat(bracket,cx,BPZ,PLATE_TOP);
+  extraPieces.push({g:seat,v:new THREE.Vector3(0,0.14,0),base:seat.position.clone()});
+});
 
 /* 305 腕部相机示意（42×42×23，实际装夹爪上，此处立在桌面上只示意规格） */
 [-0.17,0.17].forEach(function(x){
@@ -543,7 +654,7 @@ armSeat(bracket, 0.3,BPZ,PLATE_TOP);
   });
 });
 
-/* 中央立柱 4040 + 3D 打印连接件（PETG 一体底座 + 下倾62°相机转接头，角度相对水平、可调45-75°）
+/* 中央立柱 40×40 方柱 + 3D 打印连接件（PETG 一体底座 + 下倾62°相机转接头，角度相对水平、可调45-75°）
    立柱中心与底板中心重合（COLZ=BPZ），110 法兰落在 120 宽底板上两侧各留 5；
    立柱下端插入套筒深 100，柱顶高出底板面 860，光心距桌面 860 */
 var CAM=new THREE.Vector3(0,1.61,COLZ-0.065);  /* 光心在立柱前方 65，不与立柱相交 */
@@ -572,16 +683,32 @@ function buildColumn(camH,downTiltDeg){
   var colBottom=flangeTop+0.002;             /* 柱端落在套筒内底垫上 */
   var sleeveTop=colBottom+0.1;               /* 套筒深 100：柱端到筒口插入 100 */
   var len=topY-colBottom;
-  placeExt(columnGroup,len,0,colBottom+len/2,COLZ,'y');
+  /* 黑色 40×40 方柱：下端插入套筒（内孔 40.6，深 100）固定，像棍子插进套筒 */
+  box(columnGroup,0.04,len,0.04,0,colBottom+len/2,COLZ,mat(0x1d1f23,0.55,0.35));
+  [-1,1].forEach(function(sgn){   /* 方柱两侧槽线内收：外表面与柱面齐平，不凸出、不与套筒壁(内孔40.6)重叠 */
+    box(columnGroup,0.002,len-0.004,0.012,sgn*0.019,colBottom+len/2,COLZ,M.slot()).castShadow=false;
+  });
+  /* 方柱正面槽（朝工作区 -z）：外表面与柱面齐平，背板 M8 螺栓经此槽锁 T 型螺母 */
+  box(columnGroup,0.012,len-0.004,0.002,0,colBottom+len/2,COLZ-0.019,M.slot()).castShadow=false;
 
   /* ---- 3D 打印一体底座：法兰厚12 + 方形套筒深100 + 四向三角筋 ---- */
   var pr=M.printed();
-  box(columnGroup,0.11,0.012,0.11,0,PLATE_TOP+0.006,COLZ,pr);        /* 法兰 110×110×12 */
+  var fs=new THREE.Shape(),fw=0.055,fr=0.012;              /* 法兰 110×110×12 圆角，落在底板中央 */
+  fs.moveTo(-fw+fr,-fw);fs.lineTo(fw-fr,-fw);fs.quadraticCurveTo(fw,-fw,fw,-fw+fr);
+  fs.lineTo(fw,fw-fr);fs.quadraticCurveTo(fw,fw,fw-fr,fw);
+  fs.lineTo(-fw+fr,fw);fs.quadraticCurveTo(-fw,fw,-fw,fw-fr);
+  fs.lineTo(-fw,-fw+fr);fs.quadraticCurveTo(-fw,-fw,-fw+fr,-fw);
+  var flange=new THREE.Mesh(new THREE.ExtrudeGeometry(fs,{depth:0.012,bevelEnabled:false,curveSegments:12}),pr);
+  flange.rotation.x=-Math.PI/2;flange.position.set(0,PLATE_TOP,COLZ);
+  flange.castShadow=true;flange.receiveShadow=true;columnGroup.add(flange);
   box(columnGroup,0.0406,0.002,0.0406,0,flangeTop+0.001,COLZ,pr);    /* 筒内底垫，柱端落点 */
   var sleeveH=sleeveTop-flangeTop, sleeveY=flangeTop+sleeveH/2;
   [-1,1].forEach(function(sgn){
     box(columnGroup,0.0526,sleeveH,0.006,0,sleeveY,COLZ+sgn*0.0233,pr); /* 前/后壁：内孔 40.6，壁厚 6 */
     box(columnGroup,0.006,sleeveH,0.0406,sgn*0.0233,sleeveY,COLZ,pr);   /* 左/右壁 */
+    /* 套筒口收口圈：内孔 40.6 套住方柱（柱宽 40，单边间隙 0.3），不悬空不穿柱 */
+    box(columnGroup,0.056,0.008,0.0077,0,sleeveTop-0.002,COLZ+sgn*0.02415,pr);
+    box(columnGroup,0.0077,0.008,0.0406,sgn*0.02415,sleeveTop-0.002,COLZ,pr);
   });
   /* 四向三角加强筋：前后左右各一片，厚 8、高 90（自法兰顶起），根部 R4 圆角示意 */
   for(var rk=0;rk<4;rk++){
@@ -615,6 +742,7 @@ function buildColumn(camH,downTiltDeg){
     cyl(columnGroup,0.009,0.0016,p[0],flangeTop+0.0008,COLZ+p[1],M.steel());          /* Ø18 平垫圈 */
     cyl(columnGroup,0.005,0.006,p[0],flangeTop+0.0046,COLZ+p[1],M.steel());           /* M6 圆柱头 Ø10×6 */
     cyl(columnGroup,0.0025,0.0008,p[0],flangeTop+0.0074,COLZ+p[1],M.slot(),0,0,6);    /* 内六角 */
+    cyl(columnGroup,0.003,0.0216,p[0],flangeTop-0.0092,COLZ+p[1],M.steel());         /* M6 螺杆段：穿法兰、入底板攻丝盲孔深8（爆炸抬起立柱可见） */
   });
 
   /* ---- 3D 打印相机转接头（相对水平下倾62°，可调45-75°）：背板+止转耳+颊板+倾斜安装面 ---- */
@@ -637,8 +765,9 @@ function buildColumn(camH,downTiltDeg){
   cyl(columnGroup,0.006,0.006,screwHead.x,screwHead.y,screwHead.z,M.aluDark(),-(Math.PI/2-PITCH));
   /* 背板 2×M8（上下间距 70）：螺头压背板，螺杆穿背板拧入立柱前槽 T 型螺母 */
   [CAM.y-0.035,CAM.y-0.105].forEach(function(by){
-    cyl(columnGroup,0.004,0.008,0,by,COLZ-0.024,M.aluDark(),Math.PI/2); /* 螺杆只穿背板，拧入前槽 T 型螺母 */
-    cyl(columnGroup,0.0065,0.006,0,by,COLZ-0.031,M.steel(),Math.PI/2);
+    box(columnGroup,0.01,0.016,0.002,0,by,COLZ-0.019,M.steel());        /* T 型螺母嵌在立柱正面槽内（槽宽12） */
+    cyl(columnGroup,0.004,0.014,0,by,COLZ-0.021,M.aluDark(),Math.PI/2); /* M8 螺杆穿背板、入正面槽拧紧 T 型螺母 */
+    cyl(columnGroup,0.0065,0.006,0,by,COLZ-0.031,M.steel(),Math.PI/2);  /* M8 螺头压背板 */
   });
 
   /* 335L 头部相机：124×29×27，底面贴转接头安装面，相对水平下倾62°朝工作区 */
@@ -657,6 +786,7 @@ function buildColumn(camH,downTiltDeg){
   camBox.lookAt(CAM.x,CAM.y-Math.cos(PITCH),CAM.z-Math.sin(PITCH)); /* 朝工作区 -z，下倾62° */
 }
 buildColumn(0.86,62);
+extraPieces.push({g:columnGroup,v:new THREE.Vector3(0,0.22,0),base:columnGroup.position.clone()});
 registerPart('bracket',bracket,new THREE.Vector3(0,0.12,0));
 
 /* 视野锥：按 335L 官方 FOV（RGB 94°×68°）+ 当前俯角，与桌面平面求交 */
@@ -810,14 +940,16 @@ registerPart('led',ledPart,new THREE.Vector3(0,0.3,0));
    7) 框外主臂桌（2 台主臂 PiPER X）：是桌子，不是台架
       长 1200 与从臂桌一致、高 750 等高、板厚 25；
       进深取 550（底座 70×70、中心距 600、工作半径 669.59）：
-      主臂底板 720×120×10 贴框架侧桌边（板缘距后沿 15），与从臂底板严格同尺寸、板面 762 等高，
-      底座中心距框架侧后沿 75，前方至操作者侧桌边留 475，4 把 G 型夹夹后沿
-      给主臂活动和操作者手部；中心距 600、同侧同向
-      桌体：框架侧桌边 z=0.85（框外 100），操作者侧桌边 z=1.40，桌心 z=1.125
+      主臂桌整体向后（远离框架）移开，与从臂桌间隙 300、距框架前脸 150；
+      主臂底板 720×120×10 贴操作侧桌边（板缘距操作侧桌边 15），与从臂底板严格同尺寸、板面 762 等高，
+      底座中心距操作侧桌边 75，后方至框架侧桌边留 475 给主臂活动，
+      4 把 G 型夹夹操作侧边缘（脊背与手柄在桌外、朝操作者一侧，手柄朝下）；
+      中心距 600、同侧同向
+      桌体：框架侧桌边 z=0.90，操作者侧桌边 z=1.45，桌心 z=1.175
    ================================================================ */
 var master=new THREE.Group();
-var MZ=0.925;                /* 主臂底板/底座中心 z：板缘距框架侧后沿 15，中心距后沿 75 */
-var MTZ=MZ+0.095;            /* 主臂桌心 z=1.125：后沿 MZ-0.18，前沿 MZ+0.37，进深 550 */
+var MZ=1.375;                /* 主臂底板/底座中心 z：板缘距操作侧桌边 15，中心距操作侧桌边 75 */
+var MTZ=MZ-0.2;              /* 主臂桌心 z=1.175：框架侧桌边 0.90，操作者侧桌边 1.45，进深 550，与从臂桌间隙 300 */
 /* 白色桌面 1200×550，桌面高 750（与从臂桌同长等高） */
 box(master,1.2,0.025,0.55,0,0.7375,MTZ,M.white());
 /* 封边围板：顶面贴桌面下表面、外面与桌沿齐平（同从臂桌做法） */
@@ -840,7 +972,7 @@ box(master,1.2,0.025,0.55,0,0.7375,MTZ,M.white());
 [0.52,-0.52].forEach(function(x){box(master,0.04,0.04,0.35,x,0.705,MTZ,M.steel());});
 [0.195,-0.195].forEach(function(dz){box(master,1.0,0.035,0.035,0,0.16,MTZ+dz,M.steel());});
 [0.52,-0.52].forEach(function(x){box(master,0.035,0.035,0.35,x,0.16,MTZ,M.steel());});
-/* 主臂底板 720×120×10 与从臂底板一致：贴框架侧桌边，板面 762 与从臂底板面等高；
+/* 主臂底板 720×120×10 与从臂底板一致：贴操作侧桌边，板面 762 与从臂底板面等高；
    两主臂直接装板面（同从臂），中心距 600，两端各距板端 60 */
 box(master,0.7,0.002,0.11,0,0.751,MZ,M.rubber());         /* 防滑橡胶垫 2mm */
 box(master,0.72,0.01,0.12,0,0.757,MZ,M.plate());
@@ -848,12 +980,17 @@ box(master,0.72,0.0016,0.003,0,0.7612,MZ,M.slot()).castShadow=false;
 [-0.3,0.3].forEach(function(cx){
   box(master,0.003,0.0016,0.12,cx,0.7612,MZ,M.slot()).castShadow=false;
 });
-/* 底板 → 桌面：4 把 G 型夹夹框架侧桌边（不钻孔），脊背落在两桌间隙内 */
+/* 底板 → 桌面：4 把 G 型夹夹操作侧边缘（不钻孔），脊背与手柄在操作侧桌外，
+   螺杆轴线距操作侧桌边 40，压垫避开桌下前横梁（垫缘距横梁 3） */
 CLAMP_X.forEach(function(x,i){
-  makeGClamp(master,x,0.89,-1,[55,-55,55,-55][i]);
+  var clamp=makeGClamp(master,x,MZ+0.035,1,[28,42,28,42][i]);
+  extraPieces.push({g:clamp,v:new THREE.Vector3(0,-0.12,0.22),base:clamp.position.clone()});
 });
-armSeat(master,-0.3,MZ,0.762);
-armSeat(master, 0.3,MZ,0.762);
+plateHolePattern(master,MZ);
+[-0.3,0.3].forEach(function(cx){
+  var seat=armSeat(master,cx,MZ,0.762);
+  extraPieces.push({g:seat,v:new THREE.Vector3(0,0.14,0),base:seat.position.clone()});
+});
 registerPart('master',master,new THREE.Vector3(0,0,0.42));
 
 /* ================================================================
@@ -894,24 +1031,25 @@ dimLine(V(-0.36,0.81,BPZ+0.13),V(0.36,0.81,BPZ+0.13),'底板 720×120',V(0,0.06,
 dimLine(V(0.44,0.81,BPZ-0.06),V(0.44,0.81,BPZ+0.06),'宽120',V(0.09,0.03,0));
 dimLine(V(-0.44,0.84,0.6),V(-0.44,0.84,BPZ),'底座中心距桌边 75',V(-0.14,0.02,0));
 dimLine(V(-0.3,0.89,MZ),V(0.3,0.89,MZ),'主臂中心距 600',V(0,0.06,0));
-dimLine(V(-0.36,0.81,MZ-0.13),V(0.36,0.81,MZ-0.13),'主臂底板 720×120',V(0,0.06,0));
+dimLine(V(-0.36,0.81,MZ+0.13),V(0.36,0.81,MZ+0.13),'主臂底板 720×120',V(0,0.06,0));
 dimLine(V(0.44,0.81,MZ-0.06),V(0.44,0.81,MZ+0.06),'宽120',V(0.09,0.03,0));
 dimLine(V(-0.6,0.02,MTZ+0.42),V(0.6,0.02,MTZ+0.42),'主臂桌长 1200',V(0,0.07,0));
 dimLine(V(-0.72,0.02,MTZ-0.275),V(-0.72,0.02,MTZ+0.275),'主臂桌进深 550',V(-0.05,0.07,0));
 dimLine(V(0.72,0,MTZ+0.275),V(0.72,0.75,MTZ+0.275),'主臂桌高 750',V(0.1,0,0));
-dimLine(V(0.5,0.81,MZ-0.075),V(0.5,0.81,MZ),'底座中心距后沿 75',V(0.16,0.03,0));
-dimLine(V(0.5,0.81,MZ),V(0.5,0.81,MZ+0.475),'前方留 475',V(0.13,0.03,0));
-var opSq=[[-0.35,1.53],[0.35,1.53],[0.35,1.89],[-0.35,1.89]].map(function(q){
+dimLine(V(0.5,0.81,MZ),V(0.5,0.81,MZ+0.075),'底座中心距操作侧桌边 75',V(0.2,0.03,0));
+dimLine(V(0.5,0.81,MZ-0.475),V(0.5,0.81,MZ),'后方留 475',V(0.13,0.03,0));
+dimLine(V(-0.72,0.02,0.6),V(-0.72,0.02,0.9),'两桌间隙 300',V(-0.05,0.07,0));
+var opSq=[[-0.35,1.63],[0.35,1.63],[0.35,1.99],[-0.35,1.99]].map(function(q){
   return new THREE.Vector3(q[0],0.012,q[1]);});
 var opPts=[];for(var oi=0;oi<4;oi++)opPts.push(opSq[oi],opSq[(oi+1)%4]);
 dims.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(opPts),
   new THREE.LineBasicMaterial({color:0x39c2d7,transparent:true,opacity:0.9})));
 var opLabel=makeLabel('操作者站位（与主从同侧）',0.42);
-opLabel.position.set(0,0.32,1.71);dims.add(opLabel);
+opLabel.position.set(0,0.32,1.81);dims.add(opLabel);
 var sameLabel=makeLabel('主从同侧 · 橙箭头同朝工作区',0.46);
-sameLabel.position.set(0,1.04,0.775);dims.add(sameLabel);
+sameLabel.position.set(0,1.04,0.75);dims.add(sameLabel);
 var clampLabel=makeLabel('主从各 4 把橙色 G 型夹 · 不钻孔',0.42);
-clampLabel.position.set(0,0.52,0.775);dims.add(clampLabel);
+clampLabel.position.set(0,0.46,1.58);dims.add(clampLabel);
 var dynDims=new THREE.Group();dims.add(dynDims);
 function buildDynDims(){
   while(dynDims.children.length)dynDims.remove(dynDims.children[0]);
@@ -937,14 +1075,14 @@ var labels=new THREE.Group();scene.add(labels);
   ['从臂底板贴桌边·G型夹×4（2×PiPER X）· 中心距600',-0.42,0.95,0.525],
   ['305 腕部相机 ×2（示意）',-0.36,0.97,0.395],
   ['LED 灯条 ×3',0.55,2.14,0.45],
-  ['主臂桌（框外2×PiPER X）· 底板贴框架侧桌边·G型夹×4 · 中心距600',0,1.0,0.925]
+  ['主臂桌（框外2×PiPER X）· 底板贴操作侧桌边·G型夹×4 · 中心距600',0,1.0,1.375]
 ].forEach(function(l){
   var sp=makeLabel(l[0],0.42);sp.position.set(l[1],l[2],l[3]);labels.add(sp);
 });
 var dynLabels=new THREE.Group();labels.add(dynLabels);
 function buildDynLabels(){
   while(dynLabels.children.length)dynLabels.remove(dynLabels.children[0]);
-  var a=makeLabel('4040 立柱 高860 · 打印底座套筒深100',0.44);
+  var a=makeLabel('40×40 方柱 高860 · 打印底座套筒深100',0.44);
   a.position.set(-0.34,(0.762+CAM.y)/2,0.525);dynLabels.add(a);
   var b=makeLabel('335L · 下倾62°转接头（相对水平）',0.42);
   b.position.set(0,CAM.y+0.14,0.46);dynLabels.add(b);
@@ -963,11 +1101,11 @@ var PART_INFO=[
   {id:'table', name:'白桌', dim:'1200×1200 · 高750', color:'#f4f5f6',
    html:'<b>白桌</b> <span class="spec">1200×1200，桌面高 750，板厚 25</span><br>白色低反光桌板 + 钢框架桌腿、上下横梁、可调地脚。桌面不钻孔：从臂底板贴操作侧桌边，用 4 把橙色 G 型夹夹住底板+桌面，线缆沿桌边垂下。'},
   {id:'bracket', name:'一体式支架', dim:'720×120 · 距600 · 柱860', color:'#ff8a3d',
-   html:'<b>一体式双臂支架</b> <span class="spec">底板 720×120×10 贴操作侧桌边（板前缘距桌边 15、底座中心距桌边 75），2 台从臂中心距 600（两端各距板端 60，框外主臂同为 600），与框外主臂同侧同向、都朝桌面工作区；立柱中心与底板中心重合，柱顶高出底板面约 860，335L 光心距桌面 860、相对水平下倾 62°（可调 45–75°）朝工作区</span><br>底板固定改 G 型夹、不钻孔：板下垫 2mm 防滑橡胶垫，4 把重型钢制 G 型夹（橙色夹身，夹口开度 ≥50、喉深 ≥100）沿板前缘 x=±100、±200 布置（避开臂底座与立柱法兰，外侧一对靠近两臂），上颚压底板上表面、下颚螺杆垫压桌面下表面，螺杆不穿桌；机械臂以 70×70 M5×4 锁底板攻丝盲孔。中间连接为 3D 打印件（PETG，6 层壁、40% 填充）：一体底座法兰 110×110×12 落在底板上（板宽 120，两侧各留 5），方形套筒内孔 40.6×40.6 深 100 套住 4040 立柱下端、壁厚 6，前后左右四向三角加强筋（厚 8、高 90、根部 R4 圆角）抗摆；法兰四角 4×M6 圆柱头 + Ø18 平垫圈（孔距 84×84，不用锥形沉头压 PETG）锁入底板攻丝孔，不穿桌面；套筒相邻两面各 2×M5 顶丝（上下间距 50，错开加强筋）顶住立柱防转。相机端转接头相对水平下倾 62°（可调 45–75°）：背板贴立柱前脸、两侧止转耳包边 10 防转，2×M8 螺栓（上下间距 70）拧入前槽 T 型螺母，倾斜安装面与 335L 底面贴合，底部 1/4-20 螺丝穿安装面锁紧。视锥按官方 FOV 94°×68° 真实几何画：足迹梯形近边在相机投影后方约 90、远边前方约 1617 远超桌面，900×700 工作区完整落在视场内且有余量，近操作者侧约 50 桌边条不在画面内。'},
+   html:'<b>一体式双臂支架</b> <span class="spec">底板 720×120×10 贴操作侧桌边（板前缘距桌边 15、底座中心距桌边 75），2 台从臂中心距 600（两端各距板端 60，框外主臂同为 600），与框外主臂同侧同向、都朝桌面工作区；立柱中心与底板中心重合，柱顶高出底板面约 860，335L 光心距桌面 860、相对水平下倾 62°（可调 45–75°）朝工作区</span><br>底板固定改 G 型夹、不钻孔：板下垫 2mm 防滑橡胶垫，4 把重型钢制 G 型夹（橙色 C 形弯曲夹身带脊背加强筋、圆角，比例按 37mm 叠层收小，夹口开度 ≥50、喉深 ≥100）沿板前缘 x=±100、±235 布置（外侧一对尽量外移、距臂底座内缘约 13 不干涉，内侧避开立柱法兰），上压垫与下螺杆同轴，上垫贴底板上表面、下垫贴桌面下表面，螺杆不穿桌不穿底板、脊背在桌外不碰桌沿；板端防翘：夹外板端约 125 靠底板刚度与橡胶垫贴合，采集前按压检查板端无翘起。机械臂以 70×70 M5×4 锁底板攻丝盲孔（垫圈 Ø9.6 不越底座侧边，板面有 70×70 孔环/孔洞示意，爆炸视图可见 M5 螺杆段）。中间连接为 3D 打印件（PETG，6 层壁、40% 填充）：一体底座法兰 110×110×12 落在底板上（板宽 120，两侧各留 5），黑色 40×40 方柱下端插入方形套筒（内孔 40.6×40.6 深 100、壁厚 6，像棍子插进套筒），前后左右四向三角加强筋（厚 8、高 90、根部 R4 圆角）抗摆；法兰四角 4×M6 圆柱头 + Ø18 平垫圈（孔距 84×84，不用锥形沉头压 PETG）锁入底板攻丝孔，不穿桌面；套筒相邻两面各 2×M5 顶丝（上下间距 50，错开加强筋）顶住立柱防转。相机端转接头相对水平下倾 62°（可调 45–75°）：背板贴立柱前脸、两侧止转耳包边 10 防转，2×M8 螺栓（上下间距 70）穿背板入 40×40 方柱正面槽、锁槽内 T 型螺母，倾斜安装面与 335L 底面贴合，底部 1/4-20 螺丝穿安装面锁紧。视锥按官方 FOV 94°×68° 真实几何画：足迹梯形近边在相机投影后方约 90、远边前方约 1617 远超桌面，900×700 工作区完整落在视场内且有余量，近操作者侧约 50 桌边条不在画面内。'},
   {id:'led', name:'LED 灯条', dim:'×3 框顶', color:'#ffe9b8',
    html:'<b>LED 灯条 ×3</b> <span class="spec">框顶均布，3030 横梁 + 卡扣</span><br>两根 3030 型材横梁吊在顶框下，铝槽灯条用卡扣挂梁，前 / 中 / 后各一条，保证桌面照度均匀、无明显阴影。'},
   {id:'master', name:'主臂桌（框外）', dim:'1200×550 · 高750 · 距600', color:'#9fb4c8',
-   html:'<b>主臂桌（框外 2 台主臂 PiPER X）</b> <span class="spec">桌长 1200 与从臂桌一致、高 750 等高、板厚 25，进深取 550（底座 80×95、中心距 600、工作半径 669.59）</span><br>白色桌面 + 钢框架桌腿、上下横梁、可调地脚，同从臂桌做法。主臂底板 720×120×10 贴框架侧桌边（板缘距后沿 15、底座中心距后沿 75），与从臂底板严格同尺寸、板面 762 等高；板下垫防滑橡胶垫，4 把橙色 G 型夹夹住底板+桌面，脊背与手柄落在两桌间隙内、不碰操作者膝盖，前方至操作者侧桌边留 475 给主臂活动和操作者手部。主臂中心距 600、两端各距板端 60，与框内从臂同侧同向，共 4 台 PiPER X。底座占位为 80×95 外形，孔位 70×70 M5×4 锁底板攻丝孔。'}
+   html:'<b>主臂桌（框外 2 台主臂 PiPER X）</b> <span class="spec">桌长 1200 与从臂桌一致、高 750 等高、板厚 25，进深取 550（底座 80×95、中心距 600、工作半径 669.59）</span><br>白色桌面 + 钢框架桌腿、上下横梁、可调地脚，同从臂桌做法。主臂桌整体向后（远离框架）移开，与从臂桌间隙 300、距框架前脸 150，操作者站位随之后移。主臂底板 720×120×10 贴操作侧桌边（板缘距操作侧桌边 15、底座中心距桌边 75），与从臂底板严格同尺寸、板面 762 等高；板下垫防滑橡胶垫，4 把橙色 C 形 G 型夹夹操作侧边缘，脊背与 T 形手柄在操作侧桌外、手柄朝下，站位与夹子留距不碰膝盖，后方至框架侧桌边留 475 给主臂活动。主臂中心距 600、两端各距板端 60，与框内从臂同侧同向，共 4 台 PiPER X。底座按官方图纸 80×95 外形、四角 4×Ø5.4 孔距 70×70 与底板孔位对齐，M5×4 锁底板攻丝孔，中间 Ø72 圆与 6 个内部沉孔不动。'}
 ];
 var partsEl=document.getElementById('parts');
 var infoEl=document.getElementById('info');
@@ -1000,7 +1138,7 @@ function selectPart(id){
     var info=PART_INFO.filter(function(p){return p.id===id;})[0];
     infoEl.innerHTML=info.html;
   }else{
-    infoEl.innerHTML='<b>整体布局（主从同侧）</b>：共 4 台 PiPER X，操作者与 2 主臂在框外，主从底板都贴桌边、用每板 4 把橙色 G 型夹固定（不钻孔，夹子都在两桌间隙里），主从同朝桌面工作区、中心距均为 600、主从等高 750（主臂桌 1200×550 与从臂桌同长等高，主从底板同为 720×120、板面同为 762，主臂底座中心距后沿 75、前方留 475），靠操作者一侧无横杆无遮挡、卷起的黑幕横杆在后侧。点部件看说明。';
+    infoEl.innerHTML='<b>整体布局（主从同侧）</b>：共 4 台 PiPER X，操作者与 2 主臂在框外，主从底板都贴操作侧桌边、用每板 4 把橙色 C 形 G 型夹固定（不钻孔，从臂夹子在两桌间隙里、主臂夹子夹操作侧边缘），主从同朝桌面工作区、中心距均为 600、主从等高 750（主臂桌 1200×550 与从臂桌同长等高并整体后移、两桌间隙 300、操作者站位后移，主从底板同为 720×120、板面同为 762，主臂底座中心距操作侧桌边 75、后方留 475），靠操作者一侧无横杆无遮挡、卷起的黑幕横杆在后侧。点部件看说明。';
   }
 }
 selectPart(null);
@@ -1055,7 +1193,7 @@ function applyExplode(t){
   curtainPieces.concat(tablePieces).concat(extraPieces).forEach(function(p){
     p.g.position.copy(p.base).addScaledVector(p.v,t);
   });
-  fovGroup.position.y=0.12*t;
+  fovGroup.position.y=0.34*t;   /* 随支架+立柱爆炸上移，光心不脱离相机 */
 }
 explodeEl.addEventListener('input',function(){applyExplode(explodeEl.value/100);});
 
@@ -1069,10 +1207,10 @@ assessHead.addEventListener('click',function(){
 
 /* ---------- 预设视角 ---------- */
 var VIEWS={
-  iso:  {pos:[3.7,2.95,4.5],  tgt:[0,0.92,0.35]},
-  front:{pos:[0,1.35,5.0],   tgt:[0,1.0,0.3]},
-  side: {pos:[4.8,1.35,0.55],tgt:[0,1.0,0.35]},
-  top:  {pos:[0.01,5.6,0.9], tgt:[0,0.6,0.6]}
+  iso:  {pos:[3.9,3.05,4.9],  tgt:[0,0.92,0.5]},
+  front:{pos:[0,1.35,5.4],   tgt:[0,1.0,0.45]},
+  side: {pos:[5.0,1.35,0.75],tgt:[0,1.0,0.5]},
+  top:  {pos:[0.01,5.6,1.05], tgt:[0,0.6,0.75]}
 };
 var camAnim=null;
 function goView(name){
