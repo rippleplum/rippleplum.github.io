@@ -123,7 +123,7 @@
   <h1>RoboDojo 场景复现模型</h1>
   <p class="sub">4×PiPER X 主从同侧场景：操作者与 2 主臂在框外，2 从臂在靠操作者一侧桌边，主从同朝桌面工作区 · 单位 mm。主臂也是桌子：主臂桌 1200×550、高 750，与从臂桌同长等高；主从底板同为 720×120、中心距均为 600、立柱 860。拖动旋转，滚轮缩放。</p>
 
-  <div id="spec-card"><b>PiPER X 官方参数</b>：6 自由度、有效负载 1.5kg、本体 4.5kg、工作半径 669.59mm、底座安装 70×70mm M5×4、台面安装、DC24V、夹爪 500g 开合 0–100mm、示教器 550g<br><b>支架参数</b>：底板 720×120×10、从臂中心距 600、立柱 860、底座孔组 70×70 M5×4<br><b>中间连接（3D 打印 PETG，6 层壁、40% 填充）</b>：一体底座法兰 110×110×12 落在底板上，方形套筒内孔 40.6×40.6 深 100 套住 4040 立柱下端、壁厚 6，四向三角加强筋（前后左右各一片，厚 8、高 90、根部 R4 圆角）；法兰四角 4×M6 圆柱头 + Ø18 平垫圈（孔距 84×84，不用锥形沉头压 PETG）穿底板与桌面、桌下螺母锁紧，桌下横梁位置需实测避让穿孔；套筒相邻两面各 2×M5 顶丝（上下间距 50）防转。相机转接头相对水平下倾 62°（可调 45–75°）：背板两侧止转耳包边 10，2×M8（间距 70）+ T 型螺母锁立柱前槽，335L 底部 1/4-20 螺丝锁转接头<br><b>主从同侧、中心距一致：600mm（4×PiPER X）</b>，操作者与主臂在框外，从臂在靠操作者桌边，主从同朝工作区；靠操作者一侧敞开，卷起的黑幕横杆移至后侧<br><b>主臂桌（不是台架）</b>：长 1200 与从臂桌一致、高 750 等高，进深取 550（底座 70×70、中心距 600、工作半径 669.59；前方留空收窄，避免桌面前探太宽）。主臂底板 720×120×10 放在桌面靠框架侧，与从臂底板严格同尺寸，板面 760 等高；底座中心距框架侧后沿 180（与从臂一致），前方至操作者侧桌边留 370 给主臂活动和操作者手部<br><b>自检</b>：主从同侧 ✓ · 中心距均 600 ✓ · 主臂桌 1200×550 高 750、与从臂桌同长等高 ✓ · 主臂底板 720×120 = 从臂底板、靠框架侧、距后沿 180 / 前方 370 ✓ · 无斜腿台架 ✓ · 操作侧无横杆无遮挡 ✓ · 连接件齐全（法兰 / 套筒 / 四向筋 / 平垫圈 / 顶丝 / 止转耳）✓ · 尺寸标注与几何一致 ✓ · 无多余标记 ✓</div>
+  <div id="spec-card"><b>PiPER X 官方参数</b>：6 自由度、有效负载 1.5kg、本体 4.5kg、工作半径 669.59mm、底座安装 70×70mm M5×4、台面安装、DC24V、夹爪 500g 开合 0–100mm、示教器 550g<br><b>支架参数</b>：底板 720×120×10、从臂中心距 600、立柱 860、底座孔组 70×70 M5×4<br><b>中间连接（3D 打印 PETG，6 层壁、40% 填充）</b>：一体底座法兰 110×110×12 落在底板上，方形套筒内孔 40.6×40.6 深 100 套住 4040 立柱下端、壁厚 6，四向三角加强筋（前后左右各一片，厚 8、高 90、根部 R4 圆角）；法兰四角 4×M6 圆柱头 + Ø18 平垫圈（孔距 84×84，不用锥形沉头压 PETG）穿底板与桌面、桌下螺母锁紧，桌下横梁位置需实测避让穿孔；套筒相邻两面各 2×M5 顶丝（上下间距 50）防转。相机转接头相对水平下倾 62°（可调 45–75°）：背板两侧止转耳包边 10，2×M8（间距 70）+ T 型螺母锁立柱前槽，335L 底部 1/4-20 螺丝锁转接头<br><b>视锥（按官方 FOV 计算，非示意）</b>：335L 光心高出桌面 860、下倾 62°，RGB 94°×68°（640×480 时水平约 82°）。真实足迹是梯形：近边在相机投影后方约 90、远边在投影前方约 1617，远超桌面；模型中锥体按四角射线画、足迹与桌面求交（青实线），超出桌面的梯形部分淡显虚线。900×700 工作区完整落在视场内、画面四周有余量；近操作者一侧约 155 深的桌边条不在画面内<br><b>主从同侧、中心距一致：600mm（4×PiPER X）</b>，操作者与主臂在框外，从臂在靠操作者桌边，主从同朝工作区；靠操作者一侧敞开，卷起的黑幕横杆移至后侧<br><b>主臂桌（不是台架）</b>：长 1200 与从臂桌一致、高 750 等高，进深取 550（底座 70×70、中心距 600、工作半径 669.59；前方留空收窄，避免桌面前探太宽）。主臂底板 720×120×10 放在桌面靠框架侧，与从臂底板严格同尺寸，板面 760 等高；底座中心距框架侧后沿 180（与从臂一致），前方至操作者侧桌边留 370 给主臂活动和操作者手部<br><b>自检</b>：主从同侧 ✓ · 中心距均 600 ✓ · 主臂桌 1200×550 高 750、与从臂桌同长等高 ✓ · 主臂底板 720×120 = 从臂底板、靠框架侧、距后沿 180 / 前方 370 ✓ · 无斜腿台架 ✓ · 操作侧无横杆无遮挡 ✓ · 连接件齐全（法兰 / 套筒 / 四向筋 / 平垫圈 / 顶丝 / 止转耳）✓ · 视锥按官方 FOV 真实几何（近边投影后 90 / 远边前方 1617、足迹∩桌面青实线、超桌面淡显）✓ · 工作区 900×700 在视场内 ✓ · 尺寸标注与几何一致 ✓ · 无多余标记 ✓</div>
 
   <div class="toggles">
     <label class="toggle"><input type="checkbox" id="t-curtain" checked>黑幕</label>
@@ -154,8 +154,8 @@
   <div id="assess-body">
     <h2>承重结论 <span class="grade ok">锁紧后牢固</span></h2>
     <p>双臂 + 负载 + 支架约 <span class="spec">15~20kg</span>，远低于钢框架桌 <span class="spec">150kg 级</span>承重。关键在固定：120mm 窄底板必须通孔螺栓 + 桌下垫板锁死，只摆不锁会移位；立柱下端插入 3D 打印一体底座套筒（深 100）并由四向加强筋（厚 8、高 90、根部 R4 圆角）抗摆，法兰厚 12、四角 4×M6 圆柱头 + Ø18 平垫圈压紧（不用锥形沉头压 PETG），螺杆穿底板与桌面、桌下螺母锁紧；钻孔前实测桌下横梁位置并避让穿孔。套筒相邻两面各 2×M5 顶丝（上下间距 50）防转，螺栓定期复紧。</p>
-    <h2>相机覆盖结论 <span class="grade warn">只覆盖工作区</span></h2>
-    <p>335L 光心距桌面 <span class="spec">860mm</span>、相对水平下倾 <span class="spec">62°（可调 45–75°）</span>，官方 RGB <span class="spec">94°×68°±3°</span>。可靠覆盖从臂前方约 <span class="spec">900×700</span> 工作区（绿框），不是全桌面，标定按工作区做。305 腕部相机工作距离 <span class="spec">4~100cm</span>，近距罩夹爪无死区，装好实拍确认。</p>
+    <h2>相机覆盖结论 <span class="grade ok">工作区在视场内有余量</span></h2>
+    <p>335L 光心距桌面 <span class="spec">860mm</span>、相对水平下倾 <span class="spec">62°（可调 45–75°）</span>，官方 RGB <span class="spec">94°×68°±3°</span>（640×480 时水平约 <span class="spec">82°</span>）。按 FOV 四角射线算，桌面足迹是梯形：近边在相机投影后方约 <span class="spec">90mm</span>、远边在投影前方约 <span class="spec">1617mm</span>，远超桌面——模型里的视锥已按真实几何画（超出部分淡显虚线），不再是正好罩住工作区的示意。足迹与桌面求交覆盖整个桌面宽度、纵深到近操作者侧约 <span class="spec">155mm</span> 桌边条为止（该条不在画面内）；<span class="spec">900×700</span> 工作区（绿框）完整落在视场内、画面四周有余量，标定按工作区做。305 腕部相机工作距离 <span class="spec">4~100cm</span>，近距罩夹爪无死区，装好实拍确认。</p>
   </div>
 </aside>
 
@@ -669,16 +669,51 @@ function fovFootprint(hDeg,vDeg,y){
     return CAM.clone().addScaledVector(d,t);
   });
 }
+function clipToDesk(pts){
+  /* Sutherland–Hodgman：足迹多边形与桌面矩形 [-0.6,0.6]×[-0.6,0.6] 求交（xz 平面） */
+  var poly=pts.map(function(p){return {x:p.x,z:p.z,y:p.y};});
+  var edges=[
+    function(p){return p.x>=-0.6;},function(p){return p.x<=0.6;},
+    function(p){return p.z>=-0.6;},function(p){return p.z<=0.6;}
+  ];
+  var bounds=[['x',-0.6],['x',0.6],['z',-0.6],['z',0.6]];
+  for(var e=0;e<4;e++){
+    var axis=bounds[e][0],val=bounds[e][1],inside=edges[e],out=[];
+    for(var i=0;i<poly.length;i++){
+      var cur=poly[i],prv=poly[(i+poly.length-1)%poly.length];
+      var ci=inside(cur),pi=inside(prv);
+      if(ci!==pi){
+        var t=(val-prv[axis])/(cur[axis]-prv[axis]);
+        out.push({x:prv.x+(cur.x-prv.x)*t,z:prv.z+(cur.z-prv.z)*t,y:cur.y});
+      }
+      if(ci)out.push(cur);
+    }
+    poly=out;
+  }
+  return poly.map(function(p){return new THREE.Vector3(p.x,p.y,p.z);});
+}
+function polyOutline(pts,color,opacity,dashed){
+  var lp=[];
+  for(var i=0;i<pts.length;i++)lp.push(pts[i],pts[(i+1)%pts.length]);
+  var m=dashed
+    ?new THREE.LineDashedMaterial({color:color,transparent:true,opacity:opacity,dashSize:0.05,gapSize:0.035})
+    :new THREE.LineBasicMaterial({color:color,transparent:true,opacity:opacity});
+  var seg=new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(lp),m);
+  if(dashed)seg.computeLineDistances();
+  return seg;
+}
 function buildFOV(){
   while(fovGroup.children.length)fovGroup.remove(fovGroup.children[0]);
   var deskY=0.75;
-  var rgb=fovFootprint(94,68,deskY);
-  var dep=fovFootprint(90,65,deskY+0.002);
-  /* 锥体裁到桌面范围，避免穿出黑幕 */
-  rgb.concat(dep).forEach(function(pt){
-    pt.x=Math.max(-0.6,Math.min(0.6,pt.x));
-    pt.z=Math.max(-0.6,Math.min(0.6,pt.z));
-  });
+  /* 真实视锥：335L 官方 FOV 四角射线与桌面平面求交，足迹是梯形而非桌面大小的矩形。
+     光心高出桌面 860、下倾 62°（相对水平）：RGB 94°×68° 足迹近边在相机投影后方约 90
+     （z≈445，半宽≈769），远边在投影前方约 1617（z≈-1262，半宽≈1629），远超桌面；
+     与桌面求交后覆盖整个桌面宽度、纵深 z∈[-600,445]，近操作者一侧约 155 深的桌边条不在画面内。 */
+  var rgb=fovFootprint(94,68,deskY);          /* 真实梯形四角（不钳制） */
+  var dep=fovFootprint(90,65,deskY+0.002);    /* 深度 FOV 90°×65° 梯形 */
+  var rgbClip=clipToDesk(rgb);                /* 足迹 ∩ 桌面 */
+  var depClip=clipToDesk(dep);
+  /* 锥体：光心到真实梯形四角，淡显——超出桌面的部分同样画出，不捏变形 */
   var verts=[];
   for(var i=0;i<4;i++){
     var a=rgb[i],b=rgb[(i+1)%4];
@@ -688,41 +723,47 @@ function buildFOV(){
   geo.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));
   geo.computeVertexNormals();
   var cone=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({
-    color:0x39c2d7,transparent:true,opacity:0.07,side:THREE.DoubleSide,depthWrite:false}));
+    color:0x39c2d7,transparent:true,opacity:0.045,side:THREE.DoubleSide,depthWrite:false}));
   cone.renderOrder=6;fovGroup.add(cone);
+  /* 四角射线 */
   var edgePts=[];
   rgb.forEach(function(c){edgePts.push(CAM.clone(),c);});
-  for(var j=0;j<4;j++)edgePts.push(rgb[j],rgb[(j+1)%4]);
   fovGroup.add(new THREE.LineSegments(
     new THREE.BufferGeometry().setFromPoints(edgePts),
-    new THREE.LineBasicMaterial({color:0x39c2d7,transparent:true,opacity:0.6})));
-  var depPts=[];
-  for(var k=0;k<4;k++)depPts.push(dep[k],dep[(k+1)%4]);
-  fovGroup.add(new THREE.LineSegments(
-    new THREE.BufferGeometry().setFromPoints(depPts),
-    new THREE.LineBasicMaterial({color:0x7ee2a8,transparent:true,opacity:0.75})));
-  /* 桌面边框橙色：四角不在可靠覆盖内 */
+    new THREE.LineBasicMaterial({color:0x39c2d7,transparent:true,opacity:0.4})));
+  /* 完整梯形足迹：超出桌面部分淡显虚线 */
+  fovGroup.add(polyOutline(rgb,0x39c2d7,0.28,true));
+  /* 足迹 ∩ 桌面：实线 + 淡面，这才是桌面上真正进画面的范围 */
+  var fillVerts=[];
+  for(var f=1;f<rgbClip.length-1;f++){
+    [rgbClip[0],rgbClip[f],rgbClip[f+1]].forEach(function(p){
+      fillVerts.push(p.x,deskY+0.002,p.z);
+    });
+  }
+  var fillGeo=new THREE.BufferGeometry();
+  fillGeo.setAttribute('position',new THREE.Float32BufferAttribute(fillVerts,3));
+  var fill=new THREE.Mesh(fillGeo,new THREE.MeshBasicMaterial({
+    color:0x39c2d7,transparent:true,opacity:0.09,side:THREE.DoubleSide,depthWrite:false}));
+  fill.renderOrder=5;fovGroup.add(fill);
+  var clipRaised=rgbClip.map(function(p){return new THREE.Vector3(p.x,deskY+0.004,p.z);});
+  fovGroup.add(polyOutline(clipRaised,0x39c2d7,0.9,false));
+  /* 深度足迹 ∩ 桌面（绿虚线，略小于 RGB） */
+  var depRaised=depClip.map(function(p){return new THREE.Vector3(p.x,deskY+0.006,p.z);});
+  fovGroup.add(polyOutline(depRaised,0x7ee2a8,0.55,true));
+  /* 桌面边框橙色 */
   var sq=[[-0.6,-0.6],[0.6,-0.6],[0.6,0.6],[-0.6,0.6]].map(function(q){
     return new THREE.Vector3(q[0],deskY+0.004,q[1]);});
-  var sqPts=[];
-  for(var m=0;m<4;m++)sqPts.push(sq[m],sq[(m+1)%4]);
-  fovGroup.add(new THREE.LineSegments(
-    new THREE.BufferGeometry().setFromPoints(sqPts),
-    new THREE.LineBasicMaterial({color:0xff8a3d,transparent:true,opacity:0.95})));
-    /* 可靠工作区：双臂前方约 900×700（深约 700），绿框+淡绿面 */
-    var wz=new THREE.Mesh(new THREE.PlaneGeometry(0.9,0.7),
-      new THREE.MeshBasicMaterial({color:0x7ee2a8,transparent:true,opacity:0.13,depthWrite:false}));
-    wz.rotation.x=-Math.PI/2;wz.position.set(0,deskY+0.003,-0.1);wz.renderOrder=5;
-    fovGroup.add(wz);
-    var wq=[[-0.45,0.25],[0.45,0.25],[0.45,-0.45],[-0.45,-0.45]].map(function(q){
-      return new THREE.Vector3(q[0],deskY+0.005,q[1]);});
-    var wPts=[];
-    for(var n=0;n<4;n++)wPts.push(wq[n],wq[(n+1)%4]);
-    fovGroup.add(new THREE.LineSegments(
-      new THREE.BufferGeometry().setFromPoints(wPts),
-      new THREE.LineBasicMaterial({color:0x7ee2a8,transparent:true,opacity:0.95})));
-    var wzl=makeLabel('可靠工作区 ≈900×700',0.44);
-    wzl.position.set(0,0.87,-0.56);fovGroup.add(wzl);
+  fovGroup.add(polyOutline(sq,0xff8a3d,0.95,false));
+  /* 可靠工作区 900×700：完整落在足迹内，画面四周有余量 */
+  var wz=new THREE.Mesh(new THREE.PlaneGeometry(0.9,0.7),
+    new THREE.MeshBasicMaterial({color:0x7ee2a8,transparent:true,opacity:0.13,depthWrite:false}));
+  wz.rotation.x=-Math.PI/2;wz.position.set(0,deskY+0.003,-0.1);wz.renderOrder=5;
+  fovGroup.add(wz);
+  var wq=[[-0.45,0.25],[0.45,0.25],[0.45,-0.45],[-0.45,-0.45]].map(function(q){
+    return new THREE.Vector3(q[0],deskY+0.005,q[1]);});
+  fovGroup.add(polyOutline(wq,0x7ee2a8,0.95,false));
+  var wzl=makeLabel('可靠工作区 ≈900×700（在视场内）',0.44);
+  wzl.position.set(0,0.87,-0.56);fovGroup.add(wzl);
   /* 光轴落点 */
   var axisHit=new THREE.Vector3(0,deskY,CAM.z-Math.tan(PITCH)*(CAM.y-deskY));
   var axis=new THREE.Line(
@@ -733,8 +774,10 @@ function buildFOV(){
   var c1=box(fovGroup,0.09,0.003,0.008,axisHit.x,deskY+0.005,axisHit.z,crossM);
   var c2=box(fovGroup,0.008,0.003,0.09,axisHit.x,deskY+0.005,axisHit.z,crossM);
   c1.castShadow=c2.castShadow=false;
-  var sp=makeLabel('RGB足迹 94°×68° · 桌面四角不在可靠区',0.56);
-  sp.position.set(-1.05,0.85,-0.55);fovGroup.add(sp);
+  var sp=makeLabel('真实视锥 RGB 94°×68°：近边投影后90 · 远边前方1617（超桌面）',0.6);
+  sp.position.set(-1.12,0.85,-0.55);fovGroup.add(sp);
+  var sp2=makeLabel('青实线=足迹∩桌面 · 近操作者约155桌边不在画面内',0.52);
+  sp2.position.set(0.95,0.85,0.5);fovGroup.add(sp2);
 }
 buildFOV();
 
@@ -920,7 +963,7 @@ var PART_INFO=[
   {id:'table', name:'白桌', dim:'1200×1200 · 高750', color:'#f4f5f6',
    html:'<b>白桌</b> <span class="spec">1200×1200，桌面高 750，板厚 25</span><br>白色低反光桌板 + 钢框架桌腿、上下横梁、可调地脚。桌面不开孔，线缆沿靠操作者一侧桌边垂下；底板固定孔等定位后再钻，不要让商户预钻。'},
   {id:'bracket', name:'一体式支架', dim:'720×120 · 距600 · 柱860', color:'#ff8a3d',
-   html:'<b>一体式双臂支架</b> <span class="spec">底板 720×120×10，2 台从臂中心距 600（两端各距板端 60，框外主臂同为 600），底板装在靠操作者一侧桌边（距桌边 180），与框外主臂同侧同向、都朝桌面工作区；立柱中心与底板中心重合，柱顶高出底板面 860，335L 光心距桌面 860、相对水平下倾 62°（可调 45–75°）朝工作区</span><br>中间连接为 3D 打印件（PETG，6 层壁、40% 填充）：一体底座法兰 110×110×12 落在底板上（板宽 120，两侧各留 5），方形套筒内孔 40.6×40.6 深 100 套住 4040 立柱下端、壁厚 6，前后左右四向三角加强筋（厚 8、高 90、根部 R4 圆角）抗摆；法兰四角 4×M6 圆柱头 + Ø18 平垫圈（孔距 84×84，不用锥形沉头压 PETG）螺杆穿法兰、底板与桌面，桌下垫圈 + 螺母锁紧，钻孔前实测桌下横梁位置并避让穿孔；套筒相邻两面各 2×M5 顶丝（上下间距 50，错开加强筋）顶住立柱防转。相机端转接头相对水平下倾 62°（可调 45–75°）：背板贴立柱前脸、两侧止转耳包边 10 防转，2×M8 螺栓（上下间距 70）拧入前槽 T 型螺母，倾斜安装面与 335L 底面贴合，底部 1/4-20 螺丝穿安装面锁紧。此高度只可靠覆盖从臂前方约 900×700 工作区，不是全桌面。'},
+   html:'<b>一体式双臂支架</b> <span class="spec">底板 720×120×10，2 台从臂中心距 600（两端各距板端 60，框外主臂同为 600），底板装在靠操作者一侧桌边（距桌边 180），与框外主臂同侧同向、都朝桌面工作区；立柱中心与底板中心重合，柱顶高出底板面 860，335L 光心距桌面 860、相对水平下倾 62°（可调 45–75°）朝工作区</span><br>中间连接为 3D 打印件（PETG，6 层壁、40% 填充）：一体底座法兰 110×110×12 落在底板上（板宽 120，两侧各留 5），方形套筒内孔 40.6×40.6 深 100 套住 4040 立柱下端、壁厚 6，前后左右四向三角加强筋（厚 8、高 90、根部 R4 圆角）抗摆；法兰四角 4×M6 圆柱头 + Ø18 平垫圈（孔距 84×84，不用锥形沉头压 PETG）螺杆穿法兰、底板与桌面，桌下垫圈 + 螺母锁紧，钻孔前实测桌下横梁位置并避让穿孔；套筒相邻两面各 2×M5 顶丝（上下间距 50，错开加强筋）顶住立柱防转。相机端转接头相对水平下倾 62°（可调 45–75°）：背板贴立柱前脸、两侧止转耳包边 10 防转，2×M8 螺栓（上下间距 70）拧入前槽 T 型螺母，倾斜安装面与 335L 底面贴合，底部 1/4-20 螺丝穿安装面锁紧。视锥按官方 FOV 94°×68° 真实几何画：足迹梯形近边在相机投影后方约 90、远边前方约 1617 远超桌面，900×700 工作区完整落在视场内且有余量，近操作者侧约 155 桌边条不在画面内。'},
   {id:'led', name:'LED 灯条', dim:'×3 框顶', color:'#ffe9b8',
    html:'<b>LED 灯条 ×3</b> <span class="spec">框顶均布，3030 横梁 + 卡扣</span><br>两根 3030 型材横梁吊在顶框下，铝槽灯条用卡扣挂梁，前 / 中 / 后各一条，保证桌面照度均匀、无明显阴影。'},
   {id:'master', name:'主臂桌（框外）', dim:'1200×550 · 高750 · 距600', color:'#9fb4c8',
